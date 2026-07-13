@@ -1,0 +1,31 @@
+producto,numero_de_ventas,cantidad_total,ingresos_totales,costo,retorno_neto,categoria,en_campaña,estado_marketing
+Adorno de pared,100,633,48093.49,971.17,47122.32,Decoración,En campaña,Con Publicidad Activa
+Alfombra,100,615,44773.06,1280.1299999999999,43492.93,Decoración,En campaña,Con Publicidad Activa
+Aspiradora,100,651,50085.86,1034.48,49051.38,Electrodomésticos,En campaña,Con Publicidad Activa
+Auriculares,143,958,74175.58,1270.64,72904.94,Electrónica,En campaña,Con Publicidad Activa
+Batidora,100,672,50979.2,1553.8,49425.4,Electrodomésticos,En campaña,Con Publicidad Activa
+Cafetera,117,765,59607.31,1220.26,58387.05,Electrodomésticos,En campaña,Con Publicidad Activa
+Candelabro,24,160,11128.8,478.04,10650.76,Decoración,En campaña,Con Publicidad Activa
+Consola de videojuegos,99,623,46174.409999999996,388.84,45785.57,Electrónica,En campaña,Con Publicidad Activa
+Cortinas,100,610,44865.03,1081.6299999999999,43783.4,Decoración,En campaña,Con Publicidad Activa
+Cuadro decorativo,100,726,54297.6,1405.82,52891.78,Decoración,En campaña,Con Publicidad Activa
+Cámara digital,100,638,45217.96,1608.58,43609.38,Electrónica,En campaña,Con Publicidad Activa
+Elementos de cerámica,99,636,45411.09,1033.6299999999999,44377.46,Decoración,En campaña,Con Publicidad Activa
+Espejo decorativo,100,635,46783.31,685.23,46098.08,Decoración,En campaña,Con Publicidad Activa
+Freidora eléctrica,100,630,50155.15,391.62,49763.53,Electrodomésticos,En campaña,Con Publicidad Activa
+Heladera,48,330,25736.8,457.74,25279.06,Electrodomésticos,En campaña,Con Publicidad Activa
+Horno eléctrico,100,633,49913.9,993.6600000000001,48920.24,Electrodomésticos,En campaña,Con Publicidad Activa
+Jarrón decorativo,100,672,51130.88,911.3,50219.58,Decoración,En campaña,Con Publicidad Activa
+Laptop,100,617,46179.48,734.55,45444.93,Electrónica,En campaña,Con Publicidad Activa
+Lavadora,100,671,48946.44,569.27,48377.17,Electrodomésticos,En campaña,Con Publicidad Activa
+Lámpara de mesa,176,1112,82276.38,1299.04,80977.34,Decoración,En campaña,Con Publicidad Activa
+Microondas,135,912,72562.89,966.1700000000001,71596.72,Electrodomésticos,En campaña,Con Publicidad Activa
+Parlantes Bluetooth,98,660,47779.46,1061.8700000000001,46717.59,Electrónica,En campaña,Con Publicidad Activa
+Plancha de vapor,100,632,45196.63,802.45,44394.18,Electrodomésticos,En campaña,Con Publicidad Activa
+Proyector,99,626,48187.0,700.57,47486.43,Electrónica,En campaña,Con Publicidad Activa
+Rincón de plantas,101,691,50456.45,563.33,49893.12,Decoración,En campaña,Con Publicidad Activa
+Secadora,100,696,52115.45,525.48,51589.97,Electrodomésticos,En campaña,Con Publicidad Activa
+SmartWatch,100,620,47836.86,851.3,46985.56,Electrónica,En campaña,Con Publicidad Activa
+Smartphone,101,665,54132.44,1053.6200000000001,53078.82,Electrónica,En campaña,Con Publicidad Activa
+Tablet,58,374,25856.57,908.92,24947.65,Electrónica,En campaña,Con Publicidad Activa
+Televisor,100,632,47038.04,658.95,46379.09,Electrónica,En campaña,Con Publicidad Activa
